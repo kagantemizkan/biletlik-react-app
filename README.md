@@ -42,13 +42,6 @@ Gerekli paketleri yükleyin
 
 ```bash
   npm install
-  npm i react-router-dom
-  npm i framer-motion
-  npm i axios
-  npm i react-icons/cg
-  npm i react-simple-image-slider
-  npm i use-resize-observer
-  npm i sass
 ```
 
 Sunucuyu çalıştırın
