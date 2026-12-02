@@ -1,3 +1,3 @@
 export const config = {
-    secret: "secret-key"
+    secret: process.env.JWT_SECRET ?? "change-me"
   };
